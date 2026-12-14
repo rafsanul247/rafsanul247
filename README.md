@@ -86,11 +86,11 @@ const rafsan = {
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rafsanul247&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f1e&title_color=a78bfa&icon_color=22d3ee&text_color=e2e8f0"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafsanul247&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0f1e&title_color=a78bfa&text_color=e2e8f0"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rafsanul247&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1024&title_color=a78bfa&icon_color=22d3ee&text_color=e2e8f0"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafsanul247&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1024&title_color=a78bfa&text_color=e2e8f0"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rafsanul247&theme=tokyonight&hide_border=true&background=0b0f1e&ring=a78bfa&fire=f472b6&currStreakLabel=22d3ee" width="70%"/>
+  <img src="https://streak-stats.demolab.com?user=rafsanul247&theme=tokyonight&hide_border=true&background=0d1024&ring=a78bfa&fire=f472b6&currStreakLabel=22d3ee" width="70%"/>
 </p>
 
 ## 🐍 Snake eating my commits
@@ -103,5 +103,5 @@ const rafsan = {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:a78bfa,100:f472b6&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5eead4,50:a5b4fc,100:f0abfc&height=120&section=footer"/>
 </p>
