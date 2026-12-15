@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Player 01 — Rafsanul Rifat, Full-Stack Developer & Flutter Specialist"/>
+    <a href="https://hellorafsandev.vercel.app/">
+    <img src="./assets/hero.svg" width="100%" alt="Rafsanul Rifat — Full-Stack Developer & Flutter Specialist (click to open portfolio)"/>
+  </a>
 </p>
 
 <p align="center">
