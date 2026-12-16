@@ -30,7 +30,7 @@
  
 <a href="https://hellorafsandev.vercel.app/"><img src="./assets/quests.svg" width="100%" alt="Quest log and achievements"/></a>
  
-<p align="center">👉 Every quest I've cleared lives at <a href="https://hellorafsandev.vercel.app/"><b>hellorafsandev.vercel.app</b></a></p>
+<p align="center">HAVE A LOOK AT MY SHIPPED PROJECTS<a href="https://hellorafsandev.vercel.app/"><b>hellorafsandev.vercel.app</b></a></p>
  
 <h3 align="center">BATTLE LOG</h3>
 <p align="center">
@@ -46,7 +46,7 @@
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
 </p>
  
-<h3 align="center">COMMIT EATER</h3>
+<h3 align="center">MY COMMIT EATER</h3>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./snake/github-snake-dark.svg"/>
