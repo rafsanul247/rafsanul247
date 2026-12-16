@@ -30,7 +30,7 @@
  
 <a href="https://hellorafsandev.vercel.app/"><img src="./assets/quests.svg" width="100%" alt="Quest log and achievements"/></a>
  
-<p align="center">HAVE A LOOK AT MY SHIPPED PROJECTS<a href="https://hellorafsandev.vercel.app/"><b>hellorafsandev.vercel.app</b></a></p>
+<p align="center">HAVE A LOOK AT MY SHIPPED PROJECTS  <a href="https://hellorafsandev.vercel.app/"><b>hellorafsandev.vercel.app</b></a></p>
  
 <h3 align="center">BATTLE LOG</h3>
 <p align="center">
