@@ -20,7 +20,7 @@
  
 <a href="https://hellorafsandev.vercel.app/"><img src="./assets/skills.svg" width="100%" alt="Skill tree — Mobile, Frontend, Backend, Data + Ops"/></a>
  
-<h3 align="center">🎒 INVENTORY</h3>
+<h3 align="center">LOADOUT</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,js,tailwind,html,css&perline=9" /><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,postgres,mysql,mongodb,firebase,redis&perline=9" /><br/>
@@ -32,7 +32,7 @@
  
 <p align="center">👉 Every quest I've cleared lives at <a href="https://hellorafsandev.vercel.app/"><b>hellorafsandev.vercel.app</b></a></p>
  
-<h3 align="center">⚔️ BATTLE STATS</h3>
+<h3 align="center">BATTLE LOG</h3>
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=rafsanul247&show_icons=true&hide_border=true&bg_color=05060f&title_color=ff2bd6&icon_color=00f0ff&text_color=e0f7ff&ring_color=00f0ff"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafsanul247&layout=compact&hide_border=true&bg_color=05060f&title_color=ff2bd6&text_color=e0f7ff"/>
@@ -41,12 +41,12 @@
   <img src="https://streak-stats.demolab.com?user=rafsanul247&hide_border=true&background=05060f&ring=ff2bd6&fire=f5ff3b&currStreakNum=00f0ff&sideNums=00f0ff&currStreakLabel=ff2bd6&sideLabels=e0f7ff&dates=64748b&stroke=1e293b" width="70%"/>
 </p>
  
-<h3 align="center">🧊 WORLD MAP — CONTRIBUTIONS IN 3D</h3>
+<h3 align="center">COMMIT CITY</h3>
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
 </p>
  
-<h3 align="center">🐍 BOSS FIGHT — THE COMMIT SNAKE</h3>
+<h3 align="center">COMMIT EATER</h3>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./snake/github-snake-dark.svg"/>
