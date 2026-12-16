@@ -15,7 +15,7 @@
 </p>
  
 <p align="center">
-  <a href="https://hellorafsandev.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2600&pause=700&color=00F0FF&center=true&vCenter=true&width=700&lines=%3E+LOADING+PLAYER+PROFILE...;%3E+MISSION%3A+BUILD+APPS+THAT+SHIP;%3E+OPEN+FOR+CO-OP+(OPEN+SOURCE+%2B+REAL+PROJECTS);%3E+FUN+FACT%3A+BECAME+A+DEV+OUT+OF+FRUSTRATION" alt="typing"/></a>
+  <a href="https://hellorafsandev.vercel.app/"><img src="./assets/status.svg" width="100%" alt="Mission: build apps that ship. Co-op: open for open source and real projects. Origin: became a dev out of frustration."/></a>
 </p>
  
 <a href="https://hellorafsandev.vercel.app/"><img src="./assets/skills.svg" width="100%" alt="Skill tree — Mobile, Frontend, Backend, Data + Ops"/></a>
